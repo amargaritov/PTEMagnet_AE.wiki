@@ -34,7 +34,6 @@ Exit from the virtual machine.
 ssh -p 6666 user@localhost 'sudo shutdown -h now'
 ```
 5. Setup passwordless sudo on the host:
-* Shutdown the virtual machine
 ```bash
 sudo bash -c "echo 'asplos_a ALL=(ALL) NOPASSWD:ALL' >> /etc/sudoers"
 ```
