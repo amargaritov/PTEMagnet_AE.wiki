@@ -8,7 +8,7 @@
 ```bash 
 echo "cd /disk/local/PTEMagnet_AE/install/..; source source.sh" >> ~/.bashrc 
 ``` 
-Re-login to the host.
+Re-login to the machine.
 
 4. Setup passwordless login to the VM machine:
 * Generate ssh key with 
@@ -38,7 +38,7 @@ ssh -p 6666 user@localhost 'sudo shutdown -h now'
 ```bash
 sudo bash -c "echo 'asplos_a ALL=(ALL) NOPASSWD:ALL' >> /etc/sudoers"
 ```
-Re-login to the host.
+Re-login to the host machine.
 Test that you can passwordlessly run sudo on the host. This command should not ask for a password.
 ```bash
 sudo touch /test
@@ -56,7 +56,7 @@ chmod 400 ~/.ssh/<YOUR_COPIED_CLOUDLAB_KEY>
 ```bash 
 screen -L -Logfile ae_all_log -S ae_ptemagnet_all
 ```
-Enable the host ssh key in the screen
+Enable the host's ssh key in the screen
 ```bash 
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/<YOUR_COPIED_CLOUDLAB_KEY>
