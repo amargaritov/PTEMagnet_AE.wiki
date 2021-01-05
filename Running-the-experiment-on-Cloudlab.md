@@ -43,12 +43,17 @@ Test that you can passwordlessly run sudo on the host. This command should not a
 sudo touch /test
 ```
 
-6. Setup passwordless login to the host. Copy the Cloudlab key to the host.
+6. Setup passwordless login to the host. 
+* Copy the Cloudlab key to the host.
 ```bash
 # on machine you ssh to Cloudlab from
 scp -P 22 ~/.ssh/<YOUR_CLOUDLAB_KEY> <CLOUDLAB_USERNAME@CLOUDLAB_MACHINE>:~/.ssh/ 
 # on the Cloudlab machine
 chmod 400 ~/.ssh/<YOUR_COPIED_CLOUDLAB_KEY>
+```
+* Test that you can now passwordlessly login to the host
+```bash
+ssh $USER@localhost
 ```
 
 7. Prepare a screen for evaluation
