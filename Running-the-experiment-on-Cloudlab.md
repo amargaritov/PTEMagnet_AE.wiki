@@ -15,7 +15,7 @@ Re-login to the machine.
 ```bash
 ssh-keygen -t rsa
 ```
-* Boot the virtual machine with the provided disk image
+* Boot the virtual machine with the provided disk image. 
 ```bash
 KERNEL=clean; sudo qemu-system-x86_64 -kernel $KERNEL_DIR/linux_$KERNEL/arch/x86/boot/bzImage -boot c -m 64G -hda $IMAGE_DIR/rootfs.img -append "root=/dev/sda rw" -device e1000,netdev=net0 -netdev user,id=net0,hostfwd=tcp::6666-:22 --enable-kvm -smp 20 -cpu host -nographic
 ```
