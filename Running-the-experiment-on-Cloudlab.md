@@ -67,7 +67,12 @@ ssh $USER@localhost
 ```
 Exit from the newly opened session to go back to the screen session. 
 
-8. Run the evaluation
+8. Disable THP by running 
+```bash
+/disk/local/PTEMagnet_AE/evaluation/disable_thp_no_drop.sh
+```
+
+9. Run the evaluation
 ```bash
 cd $REPO_ROOT/evaluation
 . launch_all_exps_short.sh
