@@ -61,10 +61,11 @@ screen -L -Logfile ae_all_log -S ae_ptemagnet_all
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/<YOUR_COPIED_CLOUDLAB_KEY>
 ```
-* Test that you can now passwordlessly login to the host
+* Test that you can now passwordlessly login to the host. This command should not ask for a password.
 ```bash
 ssh $USER@localhost
 ```
+Exit from the newly opened session to go back to the screen session. 
 
 8. Run the evaluation
 ```bash
