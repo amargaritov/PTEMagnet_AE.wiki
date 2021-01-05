@@ -52,6 +52,7 @@ scp -P 22 ~/.ssh/<YOUR_CLOUDLAB_KEY> <CLOUDLAB_USERNAME@CLOUDLAB_MACHINE>:~/.ssh
 # on the Cloudlab machine
 chmod 400 ~/.ssh/<YOUR_COPIED_CLOUDLAB_KEY>
 ```
+<YOUR_CLOUDLAB_KEY> is the actual ssh key but not the public key (it should not have the .pub extension) 
 
 7. Prepare a screen for evaluation
 ```bash 
@@ -79,3 +80,8 @@ cd $REPO_ROOT/evaluation
 . launch_all_exps_short.sh
 ```
 This command will start booting a virtual machine. It works correctly with the message " Ubuntu 16.04.6 LTS localhost.localdomain ttyS0" following the prompt to log in (e.g. message "localhost login:"). You DON'T need to login to the prompt. From this point, the script will continue to evaluate the benchmarks automatically.
+
+10. Once the evaluation is finished, you can view the results with the following command
+```bash
+cd $REPO_ROOT/evaluation; . show_results.sh
+```
