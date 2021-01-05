@@ -1,6 +1,6 @@
 ## This instruction explains how to run the PTEMagnet_AE pack on Cloudlab.
 
-1. Create a Cloudlab experiment by instantiating the profile "ptemagnet-ae-w-short-dataset" (use the last version of the profile which is currently 2). Please name the experiment "ae-validation-1" (select another number if this one is taken) and select the Wisconsin cluster at the Finalize step of experiment creation. Booting/preparing a machine for the experiment usually takes about 10 minutes.
+1. Create a Cloudlab experiment by instantiating the profile "ptemagnet-ae-w-short-dataset" (use the last version of the profile which is currently 2). Please name the experiment "ae-validation-1" (choose another number if this one is taken) and select the Wisconsin cluster at the Finalize step of experiment creation. Booting/preparing a machine for the experiment usually takes about 10 minutes.
  
 2. Go to My Experiments -> ae-validation-1 and check the status of the machine. One the machine is ready, login to the machine using the ssh command available on the List View tab.
 
