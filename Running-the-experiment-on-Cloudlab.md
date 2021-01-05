@@ -51,19 +51,19 @@ scp -P 22 ~/.ssh/<YOUR_CLOUDLAB_KEY> <CLOUDLAB_USERNAME@CLOUDLAB_MACHINE>:~/.ssh
 # on the Cloudlab machine
 chmod 400 ~/.ssh/<YOUR_COPIED_CLOUDLAB_KEY>
 ```
-* Test that you can now passwordlessly login to the host
-```bash
-ssh $USER@localhost
-```
 
 7. Prepare a screen for evaluation
 ```bash 
 screen -L -Logfile ae_all_log -S ae_ptemagnet_all
 ```
-Enable the host's ssh key in the screen
+* Enable the host's ssh key in the screen
 ```bash 
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/<YOUR_COPIED_CLOUDLAB_KEY>
+```
+* Test that you can now passwordlessly login to the host
+```bash
+ssh $USER@localhost
 ```
 
 8. Run the evaluation
