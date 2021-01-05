@@ -24,6 +24,7 @@ KERNEL=clean; sudo qemu-system-x86_64 -kernel $KERNEL_DIR/linux_$KERNEL/arch/x86
 ```bash 
 ssh-copy-id -p 6666 user@localhost
 ```
+Type the password `user`. 
 * Test that you can passwordless login to the virtual machine. This command should not ask for a password.
 ```bash
 ssh -p 6666 user@localhost
