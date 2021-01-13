@@ -2,7 +2,7 @@
 
 1. Create a Cloudlab experiment by instantiating the profile "ptemagnet-ae-w-short-dataset" (use the last version of the profile which is currently 2). Please name the experiment "ae-validation-1" (choose another number if this one is taken) and select the Wisconsin cluster at the Finalize step of experiment creation. Booting/preparing a machine for the experiment usually takes about 15 minutes.
  
-2. Go to My Experiments -> ae-validation-1 and check the status of the machine. Once the machine is ready, extend the experiment. To extend the reservation, click on My Experiment -> ae-validation-1 -> "Experiment expires ..." -> "Extend" button at the bottom right corner. Ask for an extension of 3 days. You can provide the following reason: "This experiment runs the artifact evaluation for PTEMagnet paper conditionally accepted to ASPLOS'21. The estimated duration of an experiment is longer than 16 hours." The extension is expected to apply immediately. Then, you can login to the machine using the ssh command available on the List View tab.
+2. Go to My Experiments -> ae-validation-1 and check the status of the machine. Once the machine is ready, extend the experiment. To extend the reservation, click on My Experiment -> ae-validation-1 -> "Experiment expires ..." -> "Extend" button at the bottom right corner. Ask for an extension of 3 days (just in case). You can provide the following reason: "This experiment runs the artifact evaluation for PTEMagnet paper conditionally accepted to ASPLOS'21. The estimated duration of an experiment is longer than 16 hours." The extension is expected to apply immediately. Then, you can login to the machine using the ssh command available on the List View tab.
 
 3. Run 
 ```bash 
